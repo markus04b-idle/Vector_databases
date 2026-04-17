@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Text Embedding Demo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Embed Text</h1>
+      <label for="text-input">Enter text to embed:</label>
+      <textarea id="text-input" rows="4" placeholder="Type any text here..."></textarea>
+      <button id="embed-button">Get Embedding</button>
+      <div id="result" class="hidden">
+        <h2>Embedding Vector</h2>
+        <pre id="vector-output"></pre>
+      </div>
+      <div id="status" class="status"></div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
