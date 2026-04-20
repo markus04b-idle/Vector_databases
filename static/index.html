@@ -8,16 +8,27 @@
   </head>
   <body>
     <main>
-      <h1>Embed Text</h1>
-      <label for="text-input">Enter text to embed:</label>
-      <textarea id="text-input" rows="4" placeholder="Type any text here..."></textarea>
-      <button id="embed-button">Get Embedding</button>
-      <div id="result" class="hidden">
-        <h2>Embedding Vector</h2>
-        <pre id="vector-output"></pre>
-      </div>
-      <div id="status" class="status"></div>
+      <h1>Compare Text Similarity</h1>
+      <label for="text-input-1">First text:</label>
+      <textarea id="text-input-1" rows="3" placeholder="Enter first text..."></textarea>
+      
+      <label for="text-input-2">Second text:</label>
+      <textarea id="text-input-2" rows="3" placeholder="Enter second text..."></textarea>
+      
+      <button id="similarity-button">Compare Similarity</button>
+      
+      <div id="similarity-status" class="status"></div>
     </main>
+
+    <!-- Modal -->
+    <div id="modal" class="modal hidden">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Cosine Similarity</h2>
+        <p id="modal-similarity"></p>
+      </div>
+    </div>
+
     <script src="script.js"></script>
   </body>
 </html>
